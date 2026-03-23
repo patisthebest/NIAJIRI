@@ -1,0 +1,210 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Niajiri - The Funky Job Connector!</title>
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="{% url 'index' %}" class="logo">💼 Niajiri</a>
+            <ul>
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About Us</a></li>
+                <li><a href="{% url 'jobs' %}">Jobs</a></li>
+                <li><a href="{% url 'employers' %}">Employers</a></li>
+                <li><a href="{% url 'business_list' %}">Businesses</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+                <li><a href="{% url 'payment' %}">Pay Service</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Discover Niajiri: Purposeful Jobs in Style! 🎉</h1>
+        <p>Where innovation meets opportunity</p>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <p class="intro-text">
+            Niajiri isn't just a job site – it's a revolution! 🌟 We blend innovation with purpose to create a job-hunting experience that's as fun as it is effective. Niajiri = Nia (Purpose) + Jiri (from Job) = Purposeful Jobs that light up your life! 🔥
+        </p>
+
+        <h2 class="companies-title">Why Niajiri Rocks! 🚀</h2>
+
+        <!-- Features Grid -->
+        <div class="companies-grid">
+            <!-- 1. What is Niajiri? -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">💼</div>
+                        <h3>What is Niajiri?</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        Niajiri is the coolest job platform around! We combine purpose with opportunity to create a space where jobs have real meaning. We're not just matching resumes – we're connecting dreams with possibilities! ✨
+                    </p>
+                    <div class="company-info">
+                        <strong>Founded:</strong> 2024<br>
+                        <strong>Mission:</strong> Purposeful Employment
+                    </div>
+                    <a href="{% url 'jobs' %}" class="view-link">Explore Jobs →</a>
+                </div>
+            </div>
+
+            <!-- 2. Smart Search -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">🔍</div>
+                        <h3>Smart Search</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        Our advanced search lets you find jobs that truly match your skills and interests. Filter by location, salary, industry – whatever matters to you. Finding your perfect job has never been easier! 🎯
+                    </p>
+                    <div class="company-info">
+                        <strong>Filters:</strong> Location, Salary, Industry<br>
+                        <strong>Results:</strong> Personalized Matches
+                    </div>
+                    <a href="{% url 'contact' %}" class="view-link">Get in Touch →</a>
+                </div>
+            </div>
+
+            <!-- 3. AI-Powered Matching -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">🤖</div>
+                        <h3>AI-Powered Matching</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        Our smart AI doesn't just match keywords – it understands your "nia" (purpose)! Tell us what excites you, and we'll find jobs that make your heart sing. No more boring applications! 🎯
+                    </p>
+                    <div class="company-info">
+                        <strong>Tech:</strong> Advanced AI<br>
+                        <strong>Success Rate:</strong> 85% Match Accuracy
+                    </div>
+                    <a href="{% url 'jobs' %}" class="view-link">Find Your Match →</a>
+                </div>
+            </div>
+
+            <!-- 4. Community Vibes -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">👥</div>
+                        <h3>Community Vibes</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        Join the Niajiri community! Share tips, celebrate wins, and support each other. From interns to CEOs, we're all in this together! 🌟
+                    </p>
+                    <div class="company-info">
+                        <strong>Members:</strong> 50,000+<br>
+                        <strong>Motto:</strong> "Together We Succeed"
+                    </div>
+                    <a href="{% url 'contact' %}" class="view-link">Join the Fun →</a>
+                </div>
+            </div>
+
+            <!-- 5. Employer Perks -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">🏢</div>
+                        <h3>For Employers</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        Post jobs that attract the right talent! Our platform helps you find employees who share your vision. Premium features for serious hirers. Let's build something amazing together! 💪
+                    </p>
+                    <div class="company-info">
+                        <strong>Features:</strong> Advanced Screening<br>
+                        <strong>Reach:</strong> Targeted Candidates
+                    </div>
+                    <a href="{% url 'employers' %}" class="view-link">Post a Job →</a>
+                </div>
+            </div>
+
+            <!-- 6. Success Stories -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">🏆</div>
+                        <h3>Success Stories</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        "Niajiri changed my life! Found my dream job in tech!" - Sarah. "Thanks Niajiri for connecting me with purpose!" - Jomo. Real people, real stories, real success! 📈
+                    </p>
+                    <div class="company-info">
+                        <strong>Placements:</strong> 10,000+<br>
+                        <strong>Satisfaction:</strong> 95%
+                    </div>
+                    <a href="{% url 'jobs' %}" class="view-link">Your Story Next →</a>
+                </div>
+            </div>
+
+            <!-- 7. Fun & Funky -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">🎨</div>
+                        <h3>Fun & Funky</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        Job hunting shouldn't be boring! We add emojis, memes, and personality to make the process enjoyable. Because finding work should be as fun as the job itself! 😄
+                    </p>
+                    <div class="company-info">
+                        <strong>Style:</strong> Funky & Friendly<br>
+                        <strong>Vibe:</strong> Positive Energy
+                    </div>
+                    <a href="{% url 'index' %}" class="view-link">Feel the Vibe →</a>
+                </div>
+            </div>
+
+            <!-- 8. Future Forward -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div>
+                        <div class="company-icon">🚀</div>
+                        <h3>Future Forward</h3>
+                    </div>
+                </div>
+                <div class="company-card-content">
+                    <p class="company-description">
+                        We're always innovating! New features, better matching, more languages. Niajiri is evolving to meet your needs. The future of work starts here! 🔮
+                    </p>
+                    <div class="company-info">
+                        <strong>Updates:</strong> Monthly<br>
+                        <strong>Vision:</strong> Inclusive Employment
+                    </div>
+                    <a href="{% url 'contact' %}" class="view-link">Stay Updated →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Niajiri. All rights reserved.</p>
+    </footer>
+</body>
+</html>

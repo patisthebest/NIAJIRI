@@ -1,0 +1,82 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niajiri - Find Your Dream Job</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="{% url 'index' %}" class="logo">💼 Niajiri</a>
+            <ul>
+                <li><a href="{% url 'index' %}">Home</a></li>
+                <li><a href="{% url 'about' %}">About Us</a></li>
+                <li><a href="{% url 'jobs' %}">Jobs</a></li>
+                <li><a href="{% url 'employers' %}">Employers</a></li>
+                <li><a href="{% url 'business_list' %}">Businesses</a></li>
+                <li><a href="{% url 'contact' %}">Contact</a></li>
+                <li><a href="{% url 'payment' %}">Pay Service</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Find Your Dream Job Today</h1>
+        <p>Connect with leading companies and launch your career</p>
+        <a href="{% url 'job_list' %}" class="btn">Browse Jobs</a>
+        <a href="{% url 'register_business' %}" class="btn btn-secondary">Register Business</a>
+        <a href="{% url 'post_job' %}" class="btn btn-secondary">Post Job</a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Why Choose Niajiri?</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🎯 Targeted Opportunities</h3>
+                <p>Find jobs that match your skills and career goals with our advanced filtering system.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🏢 Top Companies</h3>
+                <p>Access exclusive opportunities from Fortune 500 companies and innovative startups.</p>
+            </div>
+            <div class="feature-card">
+                <h3>⚡ Easy Application</h3>
+                <p>Apply to jobs with just a few clicks and track your applications in real-time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat">
+                <h3>50K+</h3>
+                <p>Active Job Postings</p>
+            </div>
+            <div class="stat">
+                <h3>5000+</h3>
+                <p>Companies Hiring</p>
+            </div>
+            <div class="stat">
+                <h3>2M+</h3>
+                <p>Successful Placements</p>
+            </div>
+            <div class="stat">
+                <h3>98%</h3>
+                <p>User Satisfaction</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Niajiri. All rights reserved.</p>
+    </footer>
+</body>
+</html>
